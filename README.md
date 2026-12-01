@@ -1,5 +1,7 @@
 # EXp_03_-Entity-Student-and-build-a-CRUD-operations-using-Spring-Boot-Hibernate-Configuration
 
+## NAME : V G SAIRAIMA
+## REG NO : 212225040359
 ## AIM:
 To develop a Spring Boot application that performs CRUD (Create, Read, Update, Delete) operations on a Student entity using Spring Data JPA (Hibernate).
 
@@ -165,3 +167,15 @@ public class DemoApplication {
         SpringApplication.run(DemoApplication.class, args);
     }
 }
+
+## OUTPUT
+
+## POST MAPPING
+<img width="951" height="1017" alt="Screenshot 2026-12-01 162258" src="https://github.com/user-attachments/assets/d86ef383-90ee-413f-8711-705b17b90462" />
+
+## GET MAPPING
+
+<img width="952" height="1015" alt="Screenshot 2026-12-01 162315" src="https://github.com/user-attachments/assets/86f2aa93-86a1-4ba0-9ba1-424aad2072b4" />
+
+## RESULT:
+Hence to develop a Spring Boot application that performs CRUD (Create, Read, Update, Delete) operations on a Student entity using Spring Data JPA (Hibernate) is executed successfully
